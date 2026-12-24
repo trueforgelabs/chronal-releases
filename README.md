@@ -1,16 +1,16 @@
 # Chronal Releases
 
-**Latest Version:** 1.0.6 (stable)
+**Latest Version:** 1.0.7 (stable)
 **Date:** 2026-12-24
 
-[⬇️ Download APK](https://github.com/trueforgelabs/chronal-releases/releases/download/v1.0.6/chronal_1.0.6.apk)
+[⬇️ Download APK](https://github.com/trueforgelabs/chronal-releases/releases/download/v1.0.7/chronal_1.0.7.apk)
 
 ## Release Notes
 
-# ✨ Chronal v1.0.6
+# ✨ Chronal v1.0.7
 
-- **A scene of its own for the dialogue on Moriah**: in Genesis 22, "Where is the lamb?" now has its own image instead of repeating the one from the previous post.
-- **Dialogues in the comments**: conversations between characters now appear in the post's comments, with answers under each line and no leading dashes, and the comment counter includes them.
+- **Always up-to-date content**: fixes and additions to posts now arrive on their own when you open the app, without waiting for a new version in the store.
+- **Download all media**: in the installed app, the timeline now has a button above "Reading now" that downloads every image and video at once for offline reading, in either reading order.
 
 ---
 *This repository is automatically updated by CI/CD.*
