@@ -1,16 +1,16 @@
 # Chronal Releases
 
-**Latest Version:** 1.0.12 (stable)
+**Latest Version:** 1.0.13 (stable)
 **Date:** 2026-12-26
 
-[⬇️ Download APK](https://github.com/trueforgelabs/chronal-releases/releases/download/v1.0.12/chronal_1.0.12.apk)
+[⬇️ Download APK](https://github.com/trueforgelabs/chronal-releases/releases/download/v1.0.13/chronal_1.0.13.apk)
 
 ## Release Notes
 
-# ✨ Chronal v1.0.12
+# ✨ Chronal v1.0.13
 
-- **Listen to original-word pronunciation**: when viewing a passage in Hebrew or Koine Greek and tapping a word, you can now tap the speaker button in the word details card to hear its pronunciation on supported devices (Android, iOS, and Web).
-- **Settings screen for optional voice setup**: added a Settings area in the Profile tab showing Hebrew and Koine Greek voice readiness with a one-tap shortcut to Android Text-to-Speech settings when not yet configured.
+- **Listen to the full original passage**: in the study sheet's original-language view, you can now tap **Ouvir trecho** to hear the entire selected Hebrew or Koine Greek passage read aloud, in addition to individual words.
+- **Accurate voice check on Web**: browsers without Hebrew or Koine Greek system voices now correctly show those languages as unconfigured instead of displaying a silent speaker button.
 
 ---
 *This repository is automatically updated by CI/CD.*
